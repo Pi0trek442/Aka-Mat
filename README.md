@@ -1,17 +1,55 @@
-# aka_et_mat
+# Aka & Mat
 
-A new Flutter project.
+Application Flutter multi-jeux (échecs, dames et sudoku), sans publicité, avec niveaux de difficulté, entraînement et sauvegarde locale.
 
-## Getting Started
+## Jeux et fonctionnalités présents dans `lib/`
 
-This project is a starting point for a Flutter application.
+* **Échecs** : `chess_game_screen.dart`, `chess_board_view.dart`, `chess_training_screen.dart` et `advanced_chess_engine.dart`.
+* **Dames** : `checkers_game_screen.dart`, `checkers_board_view.dart`, `checkers_training_screen.dart` et `checkers_engine.dart`.
+* **Sudoku** : `sudoku_game_screen.dart`, `sudoku_engine.dart` et `sudoku_help_screen.dart`.
+* **Navigation, difficulté et thème** : `main.dart`, `game_menu_screen.dart`, `difficulty.dart`, `common_widgets.dart` et `theme.dart`.
+* **Historique et persistance locale** : `history_screen.dart` et `save_store.dart`.
+* **Sans publicité** : aucune régie publicitaire ni tracker tiers intégré.
 
-A few resources to get you started if this is your first Flutter project:
+## Assets présents
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* `assets/chess.jpg`
+* `assets/icon/aka.jpg`
+* `assets/icon/aka.png`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Structure du dépôt
+
+```text
+aka_et_mat/
+├── assets/
+│   ├── chess.jpg
+│   └── icon/
+│       ├── aka.jpg
+│       └── aka.png
+├── lib/
+│   ├── main.dart
+│   ├── theme.dart
+│   ├── difficulty.dart
+│   ├── common_widgets.dart
+│   ├── game_menu_screen.dart
+│   ├── save_store.dart
+│   ├── history_screen.dart
+│   ├── advanced_chess_engine.dart
+│   ├── chess_board_view.dart
+│   ├── chess_game_screen.dart
+│   ├── chess_training_screen.dart
+│   ├── checkers_engine.dart
+│   ├── checkers_board_view.dart
+│   ├── checkers_game_screen.dart
+│   ├── checkers_training_screen.dart
+│   ├── sudoku_engine.dart
+│   ├── sudoku_game_screen.dart
+│   └── sudoku_help_screen.dart
+├── android/
+├── ios/
+├── linux/
+├── macos/
+├── web/
+├── windows/
+├── test/
+└── pubspec.yaml
